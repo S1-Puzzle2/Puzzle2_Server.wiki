@@ -17,6 +17,8 @@ Eine Message besteht aus folgenden Teilen:
   * Verbindung trennen (close): Boolean
   * Bestätigen (ack): Boolean
 * Application Data (appData): Object
+  * Command Type (cmdType): Enum
+  * Command Data (cmdData): Object
 
 ## Beispiele
 Client registrieren (Client -> Server):
@@ -53,7 +55,11 @@ Eine Message an die Applikation senden:
         "checkSum": "832...",
         "appData":
         {
-            "cmdType": "Ready"
+            "cmdType": "Ready",
+            "cmdData":
+            {
+                [...]
+            }
         }
     }
 
