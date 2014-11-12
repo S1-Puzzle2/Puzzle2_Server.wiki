@@ -9,7 +9,7 @@ Das gesamte Protokoll baut auf JSON-Objekten auf.
 Eine Message besteht aus folgenden Teilen:
 * Sequence ID (seqID): Int32
 * Client ID (clientID): Int32
-* Checksum (checkSum): 
+* Checksum (checkSum): String
 * Flags: Object
   * Registrieren (register): Boolean
   * ClientType (clientType): Enum ('Unity', 'Mobile', 'Configurator')
