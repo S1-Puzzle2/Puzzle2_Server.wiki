@@ -16,9 +16,9 @@ Eine Message besteht aus folgenden Teilen:
         Wird nur benötigt, wenn ein neuer Client registriert wird
   * Verbindung trennen (close): Boolean
   * Bestätigen (ack): Boolean
-* Application Data (appData): Object
-  * Command Type (cmdType): Enum
-  * Command Data (cmdData): Object
+* Application Message (appMsg): Object
+  * Message Type (msgType): Enum
+  * Message Data (msgData): Object
 
 ## Beispiele
 Client registrieren (Client -> Server):
@@ -52,10 +52,10 @@ Eine Message an die Applikation senden:
     {
         "seqID": 1457,
         "connID": 2,
-        "appData":
+        "appMsg":
         {
-            "cmdType": "Ready",
-            "cmdData":
+            "msgType": "Ready",
+            "msgData":
             {
                 [...]
             }
