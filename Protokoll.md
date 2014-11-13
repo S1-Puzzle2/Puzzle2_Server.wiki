@@ -26,12 +26,12 @@ Client registrieren (Client -> Server):
     {   
         "seqID": 1456,
         "clientID": 2,
-        "checkSum": "643...",
         "flags":
         {
             "register": true,
             "clientType": 0
-        }
+        },
+        "checkSum": "643..."
     }
 
 Meldung bestätigen (Server -> Client):
@@ -39,11 +39,11 @@ Meldung bestätigen (Server -> Client):
     {
         "seqID": 1456,
         "clientID": 2,
-        "checkSum": "643...",
         "flags":
         {
             "ack": true
-        }
+        },
+        "checkSum": "643..."
     }
 
 
@@ -52,7 +52,6 @@ Eine Message an die Applikation senden:
     {
         "seqID": 1457,
         "clientID": 2,
-        "checkSum": "832...",
         "appData":
         {
             "cmdType": "Ready",
@@ -60,7 +59,8 @@ Eine Message an die Applikation senden:
             {
                 [...]
             }
-        }
+        },
+        "checkSum": "832..."
     }
 
 Verbindung auflösen:
@@ -68,9 +68,9 @@ Verbindung auflösen:
     {   
         "seqID": 1458,
         "clientID": 2,
-        "checkSum": "645...",
         "flags":
         {
             "close": true
-        }
+        },
+        "checkSum": "645..."
     }
