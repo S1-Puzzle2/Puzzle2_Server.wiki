@@ -8,7 +8,7 @@ Das gesamte Protokoll baut auf JSON-Objekten auf.
 
 Eine Message besteht aus folgenden Teilen:
 * Sequence ID (seqID): Int32
-* Client ID (clientID): Int32
+* Connection ID (connID): Int32
 * Checksum (checkSum): String
 * Flags: Object
   * Registrieren (register): Boolean
@@ -25,7 +25,7 @@ Client registrieren (Client -> Server):
     
     {   
         "seqID": 1456,
-        "clientID": 2,
+        "connID": 2,
         "flags":
         {
             "register": true,
@@ -38,7 +38,7 @@ Meldung bestätigen (Server -> Client):
 
     {
         "seqID": 1456,
-        "clientID": 2,
+        "connID": 2,
         "flags":
         {
             "ack": true
@@ -51,7 +51,7 @@ Eine Message an die Applikation senden:
 
     {
         "seqID": 1457,
-        "clientID": 2,
+        "connID": 2,
         "appData":
         {
             "cmdType": "Ready",
@@ -67,7 +67,7 @@ Verbindung auflösen:
 
     {   
         "seqID": 1458,
-        "clientID": 2,
+        "connID": 2,
         "flags":
         {
             "close": true
