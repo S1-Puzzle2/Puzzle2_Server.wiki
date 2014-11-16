@@ -14,7 +14,7 @@ Client sendet Packet (Client -> Server):
     {   
         "seqID": 1456,
         "clientID": 2,
-        "appData" : {
+        "appMsg" : {
             [...]
         }
         "checkSum": "643..."
