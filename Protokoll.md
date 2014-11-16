@@ -2,7 +2,9 @@
 
 ## Format
 
-Das gesamte Protokoll baut auf JSON-Objekten auf.
+Das gesamte Protokoll baut auf JSON auf.
+Ein Packet besteht aus den Packet-Daten und den Applikations-Daten.
+Terminiert wird ein Packet mit dem Null ('\0') Byte.
 
 ## Netzwerk-Daten
 
@@ -20,17 +22,12 @@ Eine Message besteht aus folgenden Teilen:
   * Message Type (msgType): Enum
   * Message Data (msgData): Object
 
-## Beispiele
+## Netzwerk-Daten Beispiele
 Client registrieren (Client -> Server):
     
     {   
         "seqID": 1456,
         "clientID": 2,
-        "flags":
-        {
-            "register": true,
-            "clientType": 0
-        },
         "checkSum": "643..."
     }
 
