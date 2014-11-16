@@ -8,6 +8,8 @@ Terminiert wird ein Packet mit dem Null ('\0') Byte.
 
 ## Netzwerk-Daten
 
+Näheres zu den Netzwerkdaten unter [Netzwerkdaten](https://github.com/S1-Puzzle2/Puzzle2_Server/wiki/Netzwerkdaten).
+
 Eine Message besteht aus folgenden Teilen:
 * Sequence ID (seqID): Int32
 * Client ID (clientID): Int32
