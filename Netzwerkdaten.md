@@ -9,11 +9,14 @@ Eine Message besteht aus folgenden Teilen:
   * Bestätigen (ack): Boolean
 
 ## Beispiele
-Client registrieren (Client -> Server):
+Client sendet Packet (Client -> Server):
     
     {   
         "seqID": 1456,
         "clientID": 2,
+        "appData" : {
+            [...]
+        }
         "checkSum": "643..."
     }
 
