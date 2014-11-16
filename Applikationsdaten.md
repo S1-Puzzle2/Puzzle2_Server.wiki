@@ -4,6 +4,8 @@
   * Message Type (msgType): Enum
   * Message Data (msgData): Object
 
+Die Message-Data enthält alle notwendigen Daten für den entsprechenden Message-Type.
+
 ## Beispiele
 
 
