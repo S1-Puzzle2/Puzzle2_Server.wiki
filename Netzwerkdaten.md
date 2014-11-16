@@ -8,7 +8,7 @@ Eine Message besteht aus folgenden Teilen:
   * Verbindung trennen (close): Boolean
   * Bestätigen (ack): Boolean
 
-# Netzwerk-Daten Beispiele
+## Beispiele
 Client registrieren (Client -> Server):
     
     {   
@@ -27,23 +27,6 @@ Meldung bestätigen (Server -> Client):
             "ack": true
         },
         "checkSum": "643..."
-    }
-
-
-Eine Message an die Applikation senden:
-
-    {
-        "seqID": 1457,
-        "clientID": 2,
-        "appMsg":
-        {
-            "msgType": "Ready",
-            "msgData":
-            {
-                [...]
-            }
-        },
-        "checkSum": "832..."
     }
 
 Verbindung auflösen:
