@@ -7,8 +7,10 @@ Eine Message besteht aus folgenden Teilen:
   * Verbindung trennen (close): Boolean
   * Bestätigen (ack): Boolean
 * Checksum (checkSum): String
+* Null-Byte: Byte
 
 Die Checksumme ist ein MD5 Hash des gesamten JSON-Objektes exklusive der Checksumme selbst und dem Null-Byte.
+Jedes Netzwerpacket wird mit einem Null-Byte abgeschlossen.
 
 ## Beispiele
 Client sendet Packet (Client -> Server):
