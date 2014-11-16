@@ -3,10 +3,12 @@
 Eine Message besteht aus folgenden Teilen:
 * Sequence ID (seqID): Int32
 * Client ID (clientID): Int32
-* Checksum (checkSum): String
 * Flags: Object
   * Verbindung trennen (close): Boolean
   * Bestätigen (ack): Boolean
+* Checksum (checkSum): String
+
+Die Checksumme ist ein MD5 Hash des gesamten JSON-Objektes exklusive der Checksumme selbst und dem Null-Byte.
 
 ## Beispiele
 Client sendet Packet (Client -> Server):
