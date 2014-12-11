@@ -1,6 +1,7 @@
 # Applikationsdaten
 
 * Application Message (appMsg): Object
+  * Player ID (playerID): String
   * Message Type (msgType): Enum
   * Message Data (msgData): Object
 
