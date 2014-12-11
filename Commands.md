@@ -9,6 +9,7 @@
 - ready();
 
 ### Server to Unity
+- YesIAmThere( string name );
 - pause();
 - unpause();
 - gameStart();
