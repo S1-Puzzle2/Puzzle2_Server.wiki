@@ -5,10 +5,10 @@ Eine Message besteht aus folgenden Teilen:
 * Flags: Object
   * Verbindung trennen (close): Boolean
   * Bestätigen (ack): Boolean
-* Checksum (checkSum): String
+* Checksum (checkSum): Long
 * Null-Byte: Byte
 
-Die Checksumme ist ein MD5 Hash des gesamten JSON-Objektes exklusive der Checksumme selbst und dem Null-Byte.
+Die Checksumme ist der CRC des gesamten JSON-Objektes exklusive der Checksumme selbst und dem Null-Byte.
 Jedes Netzwerpacket wird mit einem Null-Byte abgeschlossen.
 
 ## Beispiele
@@ -19,7 +19,7 @@ Client sendet Packet (Client -> Server):
         "appMsg" : {
             [...]
         }
-        "checkSum": "643..."
+        "checkSum": 143
     }
 
 Meldung bestätigen (Server -> Client):
@@ -30,7 +30,7 @@ Meldung bestätigen (Server -> Client):
         {
             "ack": true
         },
-        "checkSum": "643..."
+        "checkSum": 45734
     }
 
 Verbindung auflösen:
@@ -41,5 +41,5 @@ Verbindung auflösen:
         {
             "close": true
         },
-        "checkSum": "645..."
+        "checkSum": 178902
     }
