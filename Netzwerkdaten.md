@@ -8,7 +8,7 @@ Eine Message besteht aus folgenden Teilen:
 * Checksum (checkSum): Long
 * Null-Byte: Byte
 
-Die Checksumme ist der CRC des gesamten JSON-Objektes exklusive der Checksumme selbst und dem Null-Byte.
+Die Checksumme ist der CRC32 des gesamten JSON-Objektes exklusive der Checksumme selbst und dem Null-Byte.
 Jedes Netzwerpacket wird mit einem Null-Byte abgeschlossen.
 
 ## Beispiele
