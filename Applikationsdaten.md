@@ -17,6 +17,7 @@ Eine Message an die Applikation senden:
         [...]
         "appMsg":
         {
+            "playerID": "blablablub",
             "msgType": "Register",
             "msgData":
             {
