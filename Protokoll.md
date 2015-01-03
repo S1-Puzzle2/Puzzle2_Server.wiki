@@ -3,7 +3,7 @@
 ## Format
 
 Das gesamte Protokoll baut auf JSON auf.
-Ein Packet besteht aus den Packet-Daten und den Applikations-Daten.
+Ein Packet besteht aus den Packet-Daten und den Applikations-Daten enkodiert als Base64-String.
 Terminiert wird ein Packet mit dem Null ('\0') Byte.
 
 ## Netzwerk-Daten
