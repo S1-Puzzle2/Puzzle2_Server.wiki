@@ -16,9 +16,7 @@ Client sendet Packet (Client -> Server):
     
     {   
         "seqID": 1456,
-        "appMsg" : {
-            [...]
-        }
+        "appMsg" : "ADFS.....",
         "checkSum": 143
     }
 
