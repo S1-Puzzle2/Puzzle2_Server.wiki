@@ -12,6 +12,10 @@ kann den Base64-String an die Applikations-Schicht weitergeben.
 Wenn nun die Netzwerkverbindung verschlüsselt wird, wird nur der Base64-String verschlüsselt
 und nicht der gesamte Netzwerk-Traffic.
 
+## Message Type
+
+Alle verfügbaren Nachricht-Typen sind hier verfügbar: [Commands](https://github.com/S1-Puzzle2/Puzzle2_Server/wiki/Commands)
+
 ## Message Data
 
 Mittels dem Message-Type wird der Typ der Nachricht festgelegt.
