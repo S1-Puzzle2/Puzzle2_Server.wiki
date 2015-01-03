@@ -2,7 +2,7 @@
 
 * Application Message (appMsg): Object
   * Player ID (playerID): String
-  * Message Type (msgType): Enum
+  * Message Type (msgType): String
   * Message Data (msgData): Object
 
 Die Application Message wird als Base64-String über das Netzwerk versendet.
