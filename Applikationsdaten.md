@@ -5,7 +5,17 @@
   * Message Type (msgType): Enum
   * Message Data (msgData): Object
 
-Die Message-Data enthält alle notwendigen Daten für den entsprechenden Message-Type.
+Die Application Message wird als Base64-String über das Netzwerk versendet.
+Dadurch muss der Netzwerk-Stack das appMsg-Objekt nicht auslesen und
+kann den Base64-String an die Applikations-Schicht weitergeben.
+
+Wenn nun die Netzwerkverbindung verschlüsselt wird, wird nur der Base64-String verschlüsselt
+und nicht der gesamte Netzwerk-Traffic.
+
+## Message Data
+
+Mittels dem Message-Type wird der Typ der Nachricht festgelegt.
+Alle Daten, welche diese Nachricht benötigt, werden dann im Message Data-Objekt mitgesendet.
 
 ## Beispiele
 
@@ -13,16 +23,13 @@ Die Message-Data enthält alle notwendigen Daten für den entsprechenden Message
 
 Eine Message an die Applikation senden:
 
+
+    "appMsg":
     {
-        [...]
-        "appMsg":
+        "playerID": "blablablub
+        "msgType": "Register",
+        "msgData":
         {
-            "playerID": "blablablub",
-            "msgType": "Register",
-            "msgData":
-            {
-               "clientType": 0
-            }
-        },
-        [...]
+           "clientType": 0
+        }
     }
