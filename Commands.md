@@ -44,3 +44,10 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 - pieceScanned( pieceID -> int );
 - penaltyStart
 - penaltyEnd
+
+
+## App / Server
+
+### App to Server
+- getImage
+-- 
