@@ -50,4 +50,3 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 
 ### App to Server
 - getImage
--- 
