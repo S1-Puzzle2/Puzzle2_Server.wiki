@@ -49,4 +49,16 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 ## App / Server
 
 ### App to Server
-- getImage
+- getImage( string[] imageIDs )
+- getGameState
+- ready
+- register
+
+### Server to App
+- image( string imageID, string base64Image )
+- gameState( string gameName, string teamName, string[] imageIDs )
+- showImageScreen( string imageID )
+- showQuestionScreen( string question, Hashmap<int, string> answerMap )
+- showQuestionScreenResult( int userAnswer, int correctAnswer )
+- puzzleFinished( boolean isWinning )
+- gameStart
