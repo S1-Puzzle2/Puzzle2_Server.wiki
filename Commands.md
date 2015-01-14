@@ -49,7 +49,7 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 ## App / Server
 
 ### App to Server
-- getImage( string[] imageIDs )
+- getImage( string imageID )
 - getGameState
 - ready
 - register
