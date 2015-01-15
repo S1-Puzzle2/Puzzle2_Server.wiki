@@ -55,7 +55,7 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 - register
 
 ### Server to App
-- registerd( boolean success )
+- registered( boolean success )
 - image( string imageID, string base64Image )
 - gameState( string gameName, string teamName, string[] imageIDs )
 - showImageScreen( string imageID )
