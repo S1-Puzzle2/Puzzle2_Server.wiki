@@ -31,9 +31,9 @@ Eine Message an die Applikation senden:
     "appMsg":
     {
         "clientID": "blablablub
-        "msgType": "Register",
+        "msgType": "REGISTER",
         "msgData":
         {
-           "clientType": "REGISTER"
+           "clientType": "Unity"
         }
     }
