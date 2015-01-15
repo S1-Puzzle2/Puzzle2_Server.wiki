@@ -1,7 +1,7 @@
 # Applikationsdaten
 
 * Application Message (appMsg): Object
-  * Player ID (playerID): String
+  * Client ID (clientID): String
   * Message Type (msgType): String
   * Message Data (msgData): Object
 
@@ -30,10 +30,10 @@ Eine Message an die Applikation senden:
 
     "appMsg":
     {
-        "playerID": "blablablub
+        "clientID": "blablablub
         "msgType": "Register",
         "msgData":
         {
-           "clientType": 0
+           "clientType": "REGISTER"
         }
     }
