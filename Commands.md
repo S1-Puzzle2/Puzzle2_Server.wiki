@@ -53,7 +53,7 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 - getGameState
 - ready
 - register
-- questionAnswered( int questionID, int answerID )
+- questionAnswered( int answerID )
 
 ### Server to App
 - registered( boolean success )
