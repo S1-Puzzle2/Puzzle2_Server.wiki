@@ -59,3 +59,5 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 - SHOW_IMAGE_SCREEN( int imageID )
 - SHOW_QUESTION( int questionID, string questionText, Hashmap<int, string> answerMap )
 - ANSWER_CORRECT( bool correctAnswer, int correctAnswer )
+- PUZZLE_FINISHED () #Gibt an, dass der Client alle Teile gescanned hat
+- GAME_FINISHED (bool isWinning)
