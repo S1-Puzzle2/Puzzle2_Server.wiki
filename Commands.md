@@ -50,10 +50,10 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 
 ### Voll epischer QR-Code für den Login
 
-[protocols]
-eth::http://172.16.48.45:4711
-[clientID]
-0dda1398-a293-11e4-89d3-123b93f75cba
+[protocols]   
+eth::http://172.16.48.45:4711   
+[clientID]   
+0dda1398-a293-11e4-89d3-123b93f75cba   
 
 ### App to Server
 - GET_IMAGE( string imageID )
