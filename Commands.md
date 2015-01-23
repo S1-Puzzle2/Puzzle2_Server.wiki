@@ -38,7 +38,7 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 ### Server to Unity
 - YesIAmThere( string name );
 - Pause
-- GameStart
+- GAME_START(long time);
 - SHOW_QR( string uid1, string uid2 );
 - ( Hashmap|pieceID, Base64ImageData| data );
 - pieceScanned( pieceID -> int );
