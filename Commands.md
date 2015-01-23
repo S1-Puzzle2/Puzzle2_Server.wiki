@@ -39,8 +39,8 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 - YesIAmThere( string name );
 - Pause
 - GameStart
-- qrCodeSend( string uid1, string uid2 );
-- gameDataSend( Hashmap|pieceID, Base64ImageData| data );
+- SHOW_QR( string uid1, string uid2 );
+- ( Hashmap|pieceID, Base64ImageData| data );
 - pieceScanned( pieceID -> int );
 - penaltyStart
 - penaltyEnd
@@ -49,18 +49,13 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 ## App / Server
 
 ### App to Server
-- getImage( string imageID )
-- getGameState
-- ready
-- register
-- questionAnswered( int answerID )
+- GET_IMAGE( string imageID )
+- ANSWERED_QUESTION( int answerID )
 
 ### Server to App
 - registered( boolean success )
 - image( string imageID, string base64Image )
 - gameState( string gameName, string teamName, string[] imageIDs )
-- showImageScreen( string imageID )
-- showQuestionScreen( string question, Hashmap<int, string> answerMap )
-- showQuestionScreenResult( int userAnswer, int correctAnswer )
-- puzzleFinished( boolean isWinning )
-- gameStart
+- SHOW_IMAGE_SCREEN( int imageID )
+- SHOW_QUESTION( int questionID, string questionText, Hashmap<int, string> answerMap )
+- ANSWER_CORRECT( bool correctAnswer, int correctAnswer )
