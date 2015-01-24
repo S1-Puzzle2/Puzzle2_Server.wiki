@@ -41,7 +41,8 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 - GAME_START(long time);
 - SHOW_QR( string uid1, string uid2 );
 - ( Hashmap|pieceID, Base64ImageData| data );
-- pieceScanned( pieceID -> int );
+- PART_UNLOCKED(int imageID)
+- SOLVE_PUZZLE(List<Int> imageIDs)
 - penaltyStart
 - penaltyEnd
 
