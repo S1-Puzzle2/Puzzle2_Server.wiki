@@ -40,6 +40,7 @@ GameStart wird auch gesendet, wenn ein pausiertes Spiel fortgeführt wird.
 - Pause
 - GAME_START(long time);
 - SHOW_QR( string uid1, string uid2 );
+- IMAGE( int imageID, int order, string base64Image )
 - ( Hashmap|pieceID, Base64ImageData| data );
 - PART_UNLOCKED(int imageID)
 - SOLVE_PUZZLE(List<Int> imageIDs)
@@ -62,7 +63,7 @@ eth::http://172.16.48.45:4711
 
 ### Server to App
 - registered( boolean success )
-- image( string imageID, string base64Image )
+- IMAGE( int imageID, int order, string base64Image )
 - gameState( string gameName, string teamName, string[] imageIDs )
 - SHOW_IMAGE_SCREEN( int imageID )
 - SHOW_QUESTION( int questionID, string questionText, Hashmap<int, string> answerMap )
