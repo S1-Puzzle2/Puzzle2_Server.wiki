@@ -30,7 +30,7 @@ Eine Message an die Applikation senden:
 
     "appMsg":
     {
-        "clientID": "blablablub",
+        "clientID": null,
         "msgType": "REGISTER",
         "msgData":
         {
